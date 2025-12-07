@@ -22,16 +22,58 @@ img {
   border-radius: 12px;
 }
 
+main {
+  padding: 24px;
+}
+
+section + section {
+  margin-top: 24px;
+}
+
+#about p + p {
+  margin-top: 12px;
+}
+
 h1 {
   font-size: 40px;
   line-height: 140%;
 }
 
 h2 {
-  font-size: 24px;
+  font-size: 30px;
 }
 
 h1, h2 {
-  color:#291b1a
+  color:#291b1a;
+  margin-bottom: 4px;
+}
 
+ul {
+  padding-left: 25px;
+  font-size: 20px;
+}
+
+p {
+  font-size: 20px;
+}
+
+footer {
+  width: fit-content;
+  padding: 5px 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 22px;
+  color: #ffffff;
+  margin: 20px auto;
+  background-color: #000000;
+}
+
+.footer-box a {
+  text-decoration: none;
+  color: #99b2b6; 
+  transition: color 0.3s ease; 
+}
+
+.footer-box a:hover {
+  color:#09147a; 
 }
